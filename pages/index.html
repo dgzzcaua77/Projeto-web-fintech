@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinancePro - Dashboard Empresarial</title>
+<link rel="stylesheet" href="/css/styles.css">
+<h1>FinancePro</h1>
+
+<img src="/imagens/ChatGPT Image 16 de jun. de 2026, 18_50_21.png" alt="Imagem gastos financeiros logo ilustração">
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- Header -->
+    <header class="bg-blue-900 text-white shadow-lg">
+        <div class="container mx-auto flex justify-between items-center p-4">
+            <h1 class="text-2xl font-bold">FinancePro</h1>
+
+            <nav class="hidden md:flex gap-6">
+                <a href="#">Dashboard</a>
+                <a href="#">Fluxo de Caixa</a>
+                <a href="#">Relatórios</a>
+                <a href="#">Configurações</a>
+            </nav>
+
+            <div class="bg-white text-blue-900 px-4 py-2 rounded-full font-semibold">
+                Empresa XYZ
+            </div>
+        </div>
+    </header>
+
+    <!-- Conteúdo -->
+    <main class="container mx-auto p-5">
+
+        <!-- Cards Financeiros -->
+        <section class="grid grid-cols-1 md:grid-cols-4 gap-5 mb-8">
+
+            <div class="card">
+                <h3>Faturamento</h3>
+                <p class="valor text-green-600">R$ 125.000</p>
+            </div>
+
+            <div class="card">
+                <h3>Despesas</h3>
+                <p class="valor text-red-600">R$ 68.500</p>
+            </div>
+
+            <div class="card">
+                <h3>Lucro</h3>
+                <p class="valor text-blue-600">R$ 56.500</p>
+            </div>
+
+            <div class="card">
+                <h3>Saldo em Caixa</h3>
+                <p class="valor text-purple-600">R$ 210.000</p>
+            </div>
+
+        </section>
+
+        <!-- Gráfico -->
+        <section class="card mb-8">
+            <h2 class="titulo">Evolução Financeira</h2>
+
+            <div class="grafico">
+                <div class="barra h-32"></div>
+                <div class="barra h-44"></div>
+                <div class="barra h-28"></div>
+                <div class="barra h-52"></div>
+                <div class="barra h-40"></div>
+                <div class="barra h-60"></div>
+            </div>
+        </section>
+
+        <!-- Fluxo de Caixa -->
+        <section class="card mb-8 overflow-auto">
+            <h2 class="titulo">Fluxo de Caixa</h2>
+
+            <table class="w-full text-left">
+                <thead>
+                    <tr class="bg-gray-200">
+                        <th class="p-3">Data</th>
+                        <th class="p-3">Descrição</th>
+                        <th class="p-3">Tipo</th>
+                        <th class="p-3">Valor</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td class="p-3">10/06/2026</td>
+                        <td class="p-3">Venda Cliente A</td>
+                        <td class="p-3 text-green-600">Receita</td>
+                        <td class="p-3">R$ 5.000</td>
+                    </tr>
+
+                    <tr>
+                        <td class="p-3">12/06/2026</td>
+                        <td class="p-3">Fornecedor XYZ</td>
+                        <td class="p-3 text-red-600">Despesa</td>
+                        <td class="p-3">R$ 1.500</td>
+                    </tr>
+
+                    <tr>
+                        <td class="p-3">15/06/2026</td>
+                        <td class="p-3">Serviço Prestado</td>
+                        <td class="p-3 text-green-600">Receita</td>
+                        <td class="p-3">R$ 8.000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Contas -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-8">
+
+            <div class="card">
+                <h2 class="titulo">Contas a Pagar</h2>
+
+                <ul>
+                    <li>Energia Elétrica - R$ 1.200</li>
+                    <li>Internet - R$ 250</li>
+                    <li>Fornecedor ABC - R$ 4.500</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2 class="titulo">Contas a Receber</h2>
+
+                <ul>
+                    <li>Cliente Alfa - R$ 8.000</li>
+                    <li>Cliente Beta - R$ 12.500</li>
+                    <li>Cliente Gama - R$ 3.200</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <!-- Indicadores -->
+        <section class="card mb-8">
+            <h2 class="titulo">Indicadores Financeiros</h2>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
+
+                <div class="indicador">
+                    <span>45%</span>
+                    <p>Margem de Lucro</p>
+                </div>
+
+                <div class="indicador">
+                    <span>+12%</span>
+                    <p>Crescimento</p>
+                </div>
+
+                <div class="indicador">
+                    <span>R$ 1.250</span>
+                    <p>Ticket Médio</p>
+                </div>
+
+                <div class="indicador">
+                    <span>3%</span>
+                    <p>Inadimplência</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Botões -->
+        <section class="flex flex-col md:flex-row gap-4 justify-center">
+
+            <button class="btn bg-green-600">
+                Nova Receita
+            </button>
+
+            <button class="btn bg-red-600">
+                Nova Despesa
+            </button>
+
+            <button class="btn bg-blue-600">
+                Gerar Relatório
+            </button>
+
+            <button class="btn bg-purple-600">
+                Exportar PDF
+            </button>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
